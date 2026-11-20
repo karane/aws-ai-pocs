@@ -1,0 +1,9 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+
+aws:
+  region: ${AWS_REGION:us-east-2}
+  bedrock:
+    model-id: ${BEDROCK_MODEL_ID:us.amazon.nova-micro-v1:0}
