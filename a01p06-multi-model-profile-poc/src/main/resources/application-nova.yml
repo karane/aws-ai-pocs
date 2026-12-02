@@ -1,0 +1,4 @@
+aws:
+  bedrock:
+    provider: nova
+    model-id: ${BEDROCK_MODEL_ID:us.amazon.nova-micro-v1:0}
