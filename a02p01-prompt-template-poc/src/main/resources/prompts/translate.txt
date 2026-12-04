@@ -1,0 +1,4 @@
+Translate the following text from {source_language} to {target_language}. Reply with only the translation, no commentary.
+
+Text:
+{text}

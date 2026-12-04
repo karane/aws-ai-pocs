@@ -1,0 +1,4 @@
+Summarize the following text in {sentence_count} sentence(s), in a {tone} tone.
+
+Text:
+{text}
